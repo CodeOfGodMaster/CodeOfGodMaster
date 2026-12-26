@@ -71,12 +71,23 @@ I built a Python platform to test strategies across multiple markets using **pap
 | Oracle | OCI 2025 Certified DevOps Professional |
 | Oracle | OCI 2025 Certified AI Foundations Associate |
 
-## Work with me
+## 💼 Work With Me
 
-I’m available for **remote roles and freelance projects** worldwide.
+I help businesses build AI-powered applications, automate workflows and deploy machine learning solutions.
 
-- **Document search** — Find answers in company documents with direct links to the sources.
-- **Workflow automation** — Connect apps with n8n and route sensitive tasks for approval.
-- **Machine learning** — Compare models and deploy the best fit on AWS or Azure.
+- **Generative AI & AI Agents** — Build intelligent assistants and autonomous AI workflows.
+- **RAG & Document Intelligence** — Transform business documents into searchable knowledge with source citations.
+- **Workflow Automation** — Integrate applications, APIs and business processes using Python and n8n.
+- **Machine Learning & Data Science** — Develop predictive models and data-driven applications.
+- **Cloud Computing & MLOps** — Deploy and manage machine learning applications on AWS and Microsoft Azure.
+
+## 🤝 Let's Connect
+
+I'm open to international freelance projects, remote opportunities, technical consulting and AI engineering collaborations.
+
+Whether you're looking to build an AI-powered product, automate business processes or bring a machine learning solution into production, I'd be happy to discuss your project.
+
+📧 **Email:** [akshay282ladha@gmail.com](mailto:akshay282ladha@gmail.com)
+
 
 <a href="https://www.linkedin.com/in/akshayladha/"><img src="./linkedin.svg" width="214" height="44" alt="Connect on LinkedIn"></a>
