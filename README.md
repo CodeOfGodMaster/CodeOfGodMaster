@@ -3,10 +3,21 @@
 </h1>
 
 <p align="center">
-  <a href="#featured-projects">Projects</a> ·
-  <a href="#technical-expertise">Skills</a> ·
-  <a href="#professional-credentials">Credentials</a> ·
-  <a href="#work-with-me">Contact</a>
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/Projects-0F172A?style=for-the-badge&logo=github&logoColor=60A5FA" alt="Projects">
+  </a>
+  &nbsp;
+  <a href="#technical-expertise">
+    <img src="https://img.shields.io/badge/Skills-0F172A?style=for-the-badge&logo=python&logoColor=60A5FA" alt="Skills">
+  </a>
+  &nbsp;
+  <a href="#professional-credentials">
+    <img src="https://img.shields.io/badge/Credentials-0F172A?style=for-the-badge&logo=credly&logoColor=60A5FA" alt="Credentials">
+  </a>
+  &nbsp;
+  <a href="#-lets-connect">
+    <img src="https://img.shields.io/badge/Contact-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact">
+  </a>
 </p>
 
 ## About Me
