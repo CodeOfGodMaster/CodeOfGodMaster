@@ -87,7 +87,8 @@ I'm open to international freelance projects, remote opportunities, technical co
 
 Whether you're looking to build an AI-powered product, automate business processes or bring a machine learning solution into production, I'd be happy to discuss your project.
 
-📧 **Email:** [akshay282ladha@gmail.com](mailto:akshay282ladha@gmail.com)
-
+<a href="mailto:akshay282ladha@gmail.com">
+  <img src="https://img.shields.io/badge/Email-akshay282ladha%40gmail.com-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0F172A" alt="Email Akshay Ladha">
+</a>
 
 <a href="https://www.linkedin.com/in/akshayladha/"><img src="./linkedin.svg" width="214" height="44" alt="Connect on LinkedIn"></a>
